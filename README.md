@@ -20,6 +20,8 @@ The iron K spectrum and the stronger modulation at lower energies favor a magnet
 
 ## Read and reproduce
 
+**Preprint DOI** · [10.5281/zenodo.24991683](https://doi.org/10.5281/zenodo.24991683) · [Zenodo record](https://zenodo.org/records/24991683)
+
 Version 1.2 is the initial public release. It incorporates administrative, attribution, and reproducibility-packaging corrections. The scientific findings are unchanged.
 
 - [Research note (PDF)](RESEARCH_NOTE.pdf) and [Markdown](RESEARCH_NOTE.md)

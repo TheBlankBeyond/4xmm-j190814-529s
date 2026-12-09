@@ -12,3 +12,5 @@ preferred-citation:
     - name: The Blank Beyond
   version: "1.2"
   url: https://github.com/TheBlankBeyond/4xmm-j190814-529s/releases/tag/v1.2.0
+  doi: 10.5281/zenodo.24991683
+  year: 2026
