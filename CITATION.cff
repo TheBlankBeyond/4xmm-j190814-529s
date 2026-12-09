@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: Cite this research note using the preferred citation below.
+title: Recurrent 529 s X-ray modulation from 4XMM J190814.1+070027
+authors:
+  - name: The Blank Beyond
+version: "1.2"
+url: https://github.com/TheBlankBeyond/4xmm-j190814-529s
+preferred-citation:
+  type: report
+  title: Recurrent 529 s X-ray modulation from 4XMM J190814.1+070027
+  authors:
+    - name: The Blank Beyond
+  version: "1.2"
+  url: https://github.com/TheBlankBeyond/4xmm-j190814-529s/releases/tag/v1.2.0

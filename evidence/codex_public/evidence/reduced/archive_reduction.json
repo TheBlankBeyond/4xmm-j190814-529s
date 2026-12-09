@@ -1,0 +1,342 @@
+[
+  {
+    "mission": "xmm",
+    "obsid": "0830450101",
+    "raw_name": "P0830450101M1U003MIEVLI0000.fits",
+    "ccd": 7,
+    "center": [
+      15809.219309634873,
+      17977.40710114406
+    ],
+    "sky_scale_arcsec": [
+      0.05000000000000004,
+      0.05000000000000004
+    ],
+    "mjdref_tt": 50814.0,
+    "timezero": 0.0,
+    "timesys": "TT",
+    "timeref": "LOCAL",
+    "n_full": 908757,
+    "n_inner": 14435,
+    "n_primary": 13734,
+    "counts_r20": 1158,
+    "gti_intervals": 6,
+    "raw_gti_s": 134864.4405488968,
+    "screened_gti_s": 134164.4405488968,
+    "clock_frame": null,
+    "orbit": "3456_0830450101_SCX00000ROS.ASC.gz",
+    "correction_minmax_s": [
+      -84.41617622660962,
+      -73.018355949297
+    ],
+    "radec_system": "FK5",
+    "calibration": null,
+    "processing": null
+  },
+  {
+    "mission": "xmm",
+    "obsid": "0830450101",
+    "raw_name": "P0830450101M2S002MIEVLI0000.fits",
+    "ccd": 2,
+    "center": [
+      15809.219309634873,
+      17977.40710114406
+    ],
+    "sky_scale_arcsec": [
+      0.05000000000000004,
+      0.05000000000000004
+    ],
+    "mjdref_tt": 50814.0,
+    "timezero": 0.0,
+    "timesys": "TT",
+    "timeref": "LOCAL",
+    "n_full": 1193179,
+    "n_inner": 23651,
+    "n_primary": 19896,
+    "counts_r20": 1275,
+    "gti_intervals": 8,
+    "raw_gti_s": 138449.51763415337,
+    "screened_gti_s": 135065.1178469658,
+    "clock_frame": null,
+    "orbit": "3456_0830450101_SCX00000ROS.ASC.gz",
+    "correction_minmax_s": [
+      -84.41732170018132,
+      -72.7160024191356
+    ],
+    "radec_system": "FK5",
+    "calibration": null,
+    "processing": null
+  },
+  {
+    "mission": "xmm",
+    "obsid": "0830450101",
+    "raw_name": "P0830450101PNS003PIEVLI0000.fits",
+    "ccd": 2,
+    "center": [
+      15809.219309634873,
+      17977.40710114406
+    ],
+    "sky_scale_arcsec": [
+      0.05000000000000004,
+      0.05000000000000004
+    ],
+    "mjdref_tt": 50814.0,
+    "timezero": 0.0,
+    "timesys": "TT",
+    "timeref": "LOCAL",
+    "n_full": 5683086,
+    "n_inner": 79511,
+    "n_primary": 45109,
+    "counts_r20": 2834,
+    "gti_intervals": 16,
+    "raw_gti_s": 136647.81605803967,
+    "screened_gti_s": 126948.93325519562,
+    "clock_frame": 73,
+    "orbit": "3456_0830450101_SCX00000ROS.ASC.gz",
+    "correction_minmax_s": [
+      -84.38978341434786,
+      -72.84395861761314
+    ],
+    "radec_system": "FK5",
+    "calibration": null,
+    "processing": null
+  },
+  {
+    "mission": "suzaku",
+    "obsid": "508001010",
+    "raw_name": "ae508001010xi0_0_3x3n066l_cl.evt.fits",
+    "ccd": null,
+    "center": [
+      255.0694943128641,
+      371.5219163446868
+    ],
+    "sky_scale_arcsec": [
+      1.0422,
+      1.0422
+    ],
+    "mjdref_tt": 51544.00074287037,
+    "timezero": 0.0,
+    "timesys": "TT",
+    "timeref": "LOCAL",
+    "n_full": 132805,
+    "n_inner": 3386,
+    "n_primary": 3386,
+    "counts_r20": 28,
+    "gti_intervals": 28,
+    "raw_gti_s": 74439.35906249285,
+    "screened_gti_s": 74439.35906249285,
+    "clock_frame": 8.0,
+    "orbit": "ae508001010.orb.gz",
+    "correction_minmax_s": [
+      -146.20073979422546,
+      -130.4948134848842
+    ],
+    "radec_system": "FK5",
+    "calibration": "hxd20110913_xis20160607_xrt20110630_xrs20060410",
+    "processing": "3.0.22.44"
+  },
+  {
+    "mission": "suzaku",
+    "obsid": "508001010",
+    "raw_name": "ae508001010xi0_0_5x5n066l_cl.evt.fits",
+    "ccd": null,
+    "center": [
+      255.0694943128641,
+      371.5219163446868
+    ],
+    "sky_scale_arcsec": [
+      1.0422,
+      1.0422
+    ],
+    "mjdref_tt": 51544.00074287037,
+    "timezero": 0.0,
+    "timesys": "TT",
+    "timeref": "LOCAL",
+    "n_full": 52461,
+    "n_inner": 1264,
+    "n_primary": 1264,
+    "counts_r20": 2,
+    "gti_intervals": 10,
+    "raw_gti_s": 29076.28709232807,
+    "screened_gti_s": 29076.28709232807,
+    "clock_frame": 8.0,
+    "orbit": "ae508001010.orb.gz",
+    "correction_minmax_s": [
+      -142.83245507925753,
+      -134.20388334925994
+    ],
+    "radec_system": "FK5",
+    "calibration": "hxd20110913_xis20160607_xrt20110630_xrs20060410",
+    "processing": "3.0.22.44"
+  },
+  {
+    "mission": "suzaku",
+    "obsid": "508001010",
+    "raw_name": "ae508001010xi3_0_3x3n066a_cl.evt.fits",
+    "ccd": null,
+    "center": [
+      255.0694943128641,
+      371.5219163446868
+    ],
+    "sky_scale_arcsec": [
+      1.0422,
+      1.0422
+    ],
+    "mjdref_tt": 51544.00074287037,
+    "timezero": 0.0,
+    "timesys": "TT",
+    "timeref": "LOCAL",
+    "n_full": 143262,
+    "n_inner": 3892,
+    "n_primary": 3892,
+    "counts_r20": 30,
+    "gti_intervals": 28,
+    "raw_gti_s": 74439.35906249285,
+    "screened_gti_s": 74439.35906249285,
+    "clock_frame": 8.0,
+    "orbit": "ae508001010.orb.gz",
+    "correction_minmax_s": [
+      -146.20156772117727,
+      -130.4913268021242
+    ],
+    "radec_system": "FK5",
+    "calibration": "hxd20110913_xis20160607_xrt20110630_xrs20060410",
+    "processing": "3.0.22.44"
+  },
+  {
+    "mission": "suzaku",
+    "obsid": "508001010",
+    "raw_name": "ae508001010xi3_0_5x5n066a_cl.evt.fits",
+    "ccd": null,
+    "center": [
+      255.0694943128641,
+      371.5219163446868
+    ],
+    "sky_scale_arcsec": [
+      1.0422,
+      1.0422
+    ],
+    "mjdref_tt": 51544.00074287037,
+    "timezero": 0.0,
+    "timesys": "TT",
+    "timeref": "LOCAL",
+    "n_full": 55914,
+    "n_inner": 1330,
+    "n_primary": 1330,
+    "counts_r20": 4,
+    "gti_intervals": 10,
+    "raw_gti_s": 29076.28709232807,
+    "screened_gti_s": 29076.28709232807,
+    "clock_frame": 8.0,
+    "orbit": "ae508001010.orb.gz",
+    "correction_minmax_s": [
+      -142.83245507925753,
+      -134.20388334925994
+    ],
+    "radec_system": "FK5",
+    "calibration": "hxd20110913_xis20160607_xrt20110630_xrs20060410",
+    "processing": "3.0.22.44"
+  },
+  {
+    "mission": "xrism",
+    "obsid": "300013010",
+    "raw_name": "xa300013010xtd_p0300000a0_cl.evt.fits",
+    "ccd": 0,
+    "center": [
+      917.0845261039264,
+      966.9148232279772
+    ],
+    "sky_scale_arcsec": [
+      1.76798412,
+      1.76798412
+    ],
+    "mjdref_tt": 58484.00080074074,
+    "timezero": 0.0,
+    "timesys": "TT",
+    "timeref": "LOCAL",
+    "n_full": 9050317,
+    "n_inner": 54018,
+    "n_primary": 54018,
+    "counts_r20": 852,
+    "gti_intervals": 49305,
+    "raw_gti_s": 195229.2061793208,
+    "screened_gti_s": 195229.2061793208,
+    "clock_frame": 3.963136,
+    "orbit": "xa300013010.orb.gz",
+    "correction_minmax_s": [
+      -106.88420071243728,
+      -75.75436795785117
+    ],
+    "radec_system": "FK5",
+    "calibration": "gen20240315_xtd20240815_rsl20240815",
+    "processing": "03.00.013.009"
+  },
+  {
+    "mission": "xrism",
+    "obsid": "300013020",
+    "raw_name": "xa300013020xtd_p0300000a0_cl.evt.fits",
+    "ccd": 0,
+    "center": [
+      916.8824238417487,
+      966.9454301919113
+    ],
+    "sky_scale_arcsec": [
+      1.76798412,
+      1.76798412
+    ],
+    "mjdref_tt": 58484.00080074074,
+    "timezero": 0.0,
+    "timesys": "TT",
+    "timeref": "LOCAL",
+    "n_full": 10707982,
+    "n_inner": 82812,
+    "n_primary": 82812,
+    "counts_r20": 766,
+    "gti_intervals": 44422,
+    "raw_gti_s": 175923.0857181847,
+    "screened_gti_s": 175923.0857181847,
+    "clock_frame": 3.963136,
+    "orbit": "xa300013020.orb.gz",
+    "correction_minmax_s": [
+      -67.04994335136719,
+      -37.17198204221508
+    ],
+    "radec_system": "FK5",
+    "calibration": "gen20240315_xtd20240815_rsl20240815",
+    "processing": "03.00.013.009"
+  },
+  {
+    "mission": "xrism",
+    "obsid": "300013030",
+    "raw_name": "xa300013030xtd_p0300000a0_cl.evt.fits",
+    "ccd": 0,
+    "center": [
+      916.6803216556481,
+      966.9902907851908
+    ],
+    "sky_scale_arcsec": [
+      1.76798412,
+      1.76798412
+    ],
+    "mjdref_tt": 58484.00080074074,
+    "timezero": 0.0,
+    "timesys": "TT",
+    "timeref": "LOCAL",
+    "n_full": 5009639,
+    "n_inner": 18286,
+    "n_primary": 18286,
+    "counts_r20": 425,
+    "gti_intervals": 23841,
+    "raw_gti_s": 94405.15727081895,
+    "screened_gti_s": 94405.15727081895,
+    "clock_frame": 3.963136,
+    "orbit": "xa300013030.orb.gz",
+    "correction_minmax_s": [
+      -28.4561963372951,
+      -10.795738328284855
+    ],
+    "radec_system": "FK5",
+    "calibration": "gen20240315_xtd20240815_rsl20240815",
+    "processing": "03.00.013.009"
+  }
+]

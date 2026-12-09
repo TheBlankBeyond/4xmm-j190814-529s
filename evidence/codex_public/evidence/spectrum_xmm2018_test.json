@@ -1,0 +1,165 @@
+{
+ "n_channels_used": [
+  1904,
+  1899,
+  1899
+ ],
+ "continuum": {
+  "powerlaw": {
+   "cstat": 5657.751359649815,
+   "dof": 5697,
+   "params": {
+    "constant.factor": 1.0,
+    "TBabs.nH": 1.5847746222708632,
+    "powerlaw.PhoIndex": 0.17093192232711893,
+    "powerlaw.norm": 1.8037756246242508e-05,
+    "const_m1": 1.1932467617865516,
+    "const_m2": 1.2809541357645997
+   },
+   "with_lines": {
+    "cstat": 5596.368022584267,
+    "dof": 5694,
+    "params": {
+     "constant.factor": 1.0,
+     "TBabs.nH": 1.8404327518504866,
+     "powerlaw.PhoIndex": 0.342329662061948,
+     "powerlaw.norm": 2.2426269718609343e-05,
+     "gaussian.LineE": 6.4,
+     "gaussian.Sigma": 0.01,
+     "gaussian.norm": 2.461257942298739e-06,
+     "gaussian_5.LineE": 6.7,
+     "gaussian_5.Sigma": 0.01,
+     "gaussian_5.norm": 1.6739823185231938e-06,
+     "gaussian_6.LineE": 6.97,
+     "gaussian_6.Sigma": 0.01,
+     "gaussian_6.norm": 1.4741373833297222e-06,
+     "const_m1": 1.19961667957608,
+     "const_m2": 1.2896872946139204
+    }
+   },
+   "deltaC": 61.383337065547494
+  },
+  "pcfabs*powerlaw": {
+   "cstat": 5640.984156889397,
+   "dof": 5695,
+   "params": {
+    "constant.factor": 1.0,
+    "TBabs.nH": 2.4377559112348037,
+    "pcfabs.nH": 47.080920032329665,
+    "pcfabs.CvrFract": 0.6012885021568568,
+    "powerlaw.PhoIndex": 0.8962735155184649,
+    "powerlaw.norm": 0.00010199372432276096,
+    "const_m1": 1.1979934319758856,
+    "const_m2": 1.2915614627693874
+   },
+   "with_lines": {
+    "cstat": 5580.012598030737,
+    "dof": 5692,
+    "params": {
+     "constant.factor": 1.0,
+     "TBabs.nH": 1.5227086232769809,
+     "pcfabs.nH": 8.159239039686474,
+     "pcfabs.CvrFract": 0.5997482886367183,
+     "powerlaw.PhoIndex": 0.8209700624170022,
+     "powerlaw.norm": 5.5801254760604183e-05,
+     "gaussian.LineE": 6.4,
+     "gaussian.Sigma": 0.01,
+     "gaussian.norm": 2.55935585729891e-06,
+     "gaussian_6.LineE": 6.7,
+     "gaussian_6.Sigma": 0.01,
+     "gaussian_6.norm": 1.8074949523114006e-06,
+     "gaussian_7.LineE": 6.97,
+     "gaussian_7.Sigma": 0.01,
+     "gaussian_7.norm": 1.6620953822907607e-06,
+     "const_m1": 1.1889148428350864,
+     "const_m2": 1.2813318193541645
+    }
+   },
+   "deltaC": 60.9715588586605
+  },
+  "bremss": {
+   "cstat": 5865.73805886141,
+   "dof": 5697,
+   "params": {
+    "constant.factor": 1.0,
+    "TBabs.nH": 4.746114136969655,
+    "bremss.kT": 200.0,
+    "bremss.norm": 0.000309063207469403,
+    "const_m1": 1.1433090374783537,
+    "const_m2": 1.2163020435649068
+   },
+   "with_lines": {
+    "cstat": 5712.712312072746,
+    "dof": 5694,
+    "params": {
+     "constant.factor": 1.0,
+     "TBabs.nH": 4.260048861708574,
+     "bremss.kT": 199.9997150193609,
+     "bremss.norm": 0.000276908763107643,
+     "gaussian.LineE": 6.4,
+     "gaussian.Sigma": 0.01,
+     "gaussian.norm": 3.426213804222997e-06,
+     "gaussian_5.LineE": 6.7,
+     "gaussian_5.Sigma": 0.01,
+     "gaussian_5.norm": 2.577607427322861e-06,
+     "gaussian_6.LineE": 6.97,
+     "gaussian_6.Sigma": 0.01,
+     "gaussian_6.norm": 2.4583502852074778e-06,
+     "const_m1": 1.1718301591491835,
+     "const_m2": 1.2505371991849248
+    }
+   },
+   "deltaC": 153.02574678866404
+  }
+ },
+ "best_continuum": "pcfabs*powerlaw",
+ "lines_best_continuum": {
+  "6.40": {
+   "norm": 2.5592362957763057e-06,
+   "norm_90": [
+    1.8273584390564266e-06,
+    3.3490674045066953e-06
+   ],
+   "eqwidth_eV": 179.5544323,
+   "eqwidth_90_eV": [
+    128.20633548957366,
+    234.9684933521259
+   ]
+  },
+  "6.70": {
+   "norm": 1.8075092604582355e-06,
+   "norm_90": [
+    1.0898817445756192e-06,
+    2.5896316509844136e-06
+   ],
+   "eqwidth_eV": 103.81969550000001,
+   "eqwidth_90_eV": [
+    62.600614739956434,
+    148.74323210615512
+   ]
+  },
+  "6.97": {
+   "norm": 1.662394017389064e-06,
+   "norm_90": [
+    9.07248787517072e-07,
+    2.4908888293070916e-06
+   ],
+   "eqwidth_eV": 125.39231170000001,
+   "eqwidth_90_eV": [
+    68.43264687180542,
+    187.8846442103285
+   ]
+  }
+ },
+ "flux_0p2_12_pn_obs": 1.1535628089651975e-12,
+ "flux_2_10_pn_obs": 8.72660367060539e-13,
+ "calibration": {
+  "nsim": 2,
+  "deltaC_obs": 60.9715588586605,
+  "n_ge": 0,
+  "p": 0.3333333333333333,
+  "sim_median": 18.604362975760978,
+  "sim_p95": 35.00748000905291,
+  "sim_max": 36.830048568307575
+ }
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "file": "0705_0085200301_SCX00000ROS.ASC.gz",
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0085200301/ODF/0705_0085200301_SCX00000ROS.ASC.gz",
+    "sha256": "4fafbf8e42d7baa6cf4e68f16fdfe437c2bac57aeb3f36783af69ecda4f56e5f"
+  },
+  {
+    "file": "0801_0085200401_SCX00000ROS.ASC.gz",
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0085200401/ODF/0801_0085200401_SCX00000ROS.ASC.gz",
+    "sha256": "b75c91fb5d383631f2f885302907312dcdbc1583c1726dc4ecdc66c4d95f6a81"
+  },
+  {
+    "file": "0802_0085200501_SCX00000ROS.ASC.gz",
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0085200501/ODF/0802_0085200501_SCX00000ROS.ASC.gz",
+    "sha256": "01866fd7baccccee1e64376a2e738c1a19d72f9bd433cc8bb56507d8ca748dca"
+  },
+  {
+    "file": "3456_0830450101_SCX00000ROS.ASC.gz",
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0830450101/ODF/3456_0830450101_SCX00000ROS.ASC.gz",
+    "sha256": "1b2fa5b3989b4217ed13107ecd73fc35b80c4c2ba133cc7c3c2f64ddc20d1aa7"
+  },
+  {
+    "file": "P0085200301M1S001MIEVLI0000.FTZ",
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0085200301/PPS/P0085200301M1S001MIEVLI0000.FTZ",
+    "sha256": "c75c5a120c4a82a40eb7b99de54d3747a955b5f5d81f5218466b02fe39786ac5"
+  },
+  {
+    "file": "P0085200301M2S005MIEVLI0000.FTZ",
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0085200301/PPS/P0085200301M2S005MIEVLI0000.FTZ",
+    "sha256": "5b0606a8c0e1606f2974523a46d23de936adab37dcd4724311c17231f827aff8"
+  },
+  {
+    "file": "P0085200301PNS002PIEVLI0000.FTZ",
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0085200301/PPS/P0085200301PNS002PIEVLI0000.FTZ",
+    "sha256": "53143b5ac86b17bf8ff30ba3dba9f40b020a5338c73a35e0d0507836306ce617"
+  },
+  {
+    "file": "P0085200401M1S001MIEVLI0000.FTZ",
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0085200401/PPS/P0085200401M1S001MIEVLI0000.FTZ",
+    "sha256": "0e3385bade9954212e1fe95f67d7d0e1b72f9ba15060b5d0275292c84485ecd4"
+  },
+  {
+    "file": "P0085200401M2S005MIEVLI0000.FTZ",
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0085200401/PPS/P0085200401M2S005MIEVLI0000.FTZ",
+    "sha256": "870edcea6ce7e372ba3860df6f9c40301658a92a51482d6cc1db8b3e60875d1c"
+  },
+  {
+    "file": "P0085200401PNS002PIEVLI0000.FTZ",
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0085200401/PPS/P0085200401PNS002PIEVLI0000.FTZ",
+    "sha256": "c934f6832f8012e3b7f9035000793a2aae1541f2073261f229ce3e152b6614af"
+  },
+  {
+    "file": "P0085200501M1U002MIEVLI0000.FTZ",
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0085200501/PPS/P0085200501M1U002MIEVLI0000.FTZ",
+    "sha256": "60dafcf194bad150e64c04e5eda8378629afc5318d001a2b74b41e6149de1109"
+  },
+  {
+    "file": "P0085200501M2U002MIEVLI0000.FTZ",
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0085200501/PPS/P0085200501M2U002MIEVLI0000.FTZ",
+    "sha256": "c2ab82d3b4aa591b5369ff18bac1bb98a335466fcf40ecbac12ef459bbdbd2fd"
+  },
+  {
+    "file": "P0085200501PNU002PIEVLI0000.FTZ",
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0085200501/PPS/P0085200501PNU002PIEVLI0000.FTZ",
+    "sha256": "482c8ac4c33116d071b34c7a312ac0bb00928a1d0ae529ccb715ab826aec2591"
+  },
+  {
+    "file": "P0830450101M1U003MIEVLI0000.FTZ",
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0830450101/PPS/P0830450101M1U003MIEVLI0000.FTZ",
+    "sha256": "f14c8b98e5a606092bcbd63cd601138ebaca23a8503eca6a50c2a05b607c0502"
+  },
+  {
+    "file": "P0830450101M2S002MIEVLI0000.FTZ",
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0830450101/PPS/P0830450101M2S002MIEVLI0000.FTZ",
+    "sha256": "59e5f8cacce5839add7426dbaee668ccf5a93fb14fb0ef5de9ff522208398eee"
+  },
+  {
+    "file": "P0830450101PNS003PIEVLI0000.FTZ",
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0830450101/PPS/P0830450101PNS003PIEVLI0000.FTZ",
+    "sha256": "235fdbcdc89a9c52331259a872b1f317e77134ae1f70c119308440363df700fb"
+  }
+]

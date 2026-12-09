@@ -1,0 +1,186 @@
+{
+ "name": "P3_freeE",
+ "gauss_names": [
+  "gaussian",
+  "gaussian_6",
+  "gaussian_7"
+ ],
+ "expr": "constant*tbabs*pcfabs*(powerlaw+gaussian+gaussian+gaussian)",
+ "cstat": 1493.3654156068137,
+ "dof": 1486,
+ "nfree": 11,
+ "aic": 1515.3654156068137,
+ "params": {
+  "constant.factor": {
+   "value": 1.0,
+   "frozen": true,
+   "sigma": 0.0
+  },
+  "TBabs.nH": {
+   "value": 5.085850057348414,
+   "frozen": false,
+   "sigma": 0.9570436931648906
+  },
+  "pcfabs.nH": {
+   "value": 17.213421407679373,
+   "frozen": false,
+   "sigma": 5.028762806318249
+  },
+  "pcfabs.CvrFract": {
+   "value": 0.7161457104599003,
+   "frozen": false,
+   "sigma": 0.08005509721871548
+  },
+  "powerlaw.PhoIndex": {
+   "value": 1.9277355248059334,
+   "frozen": false,
+   "sigma": 0.20886568512155013
+  },
+  "powerlaw.norm": {
+   "value": 0.0006701595229202135,
+   "frozen": false,
+   "sigma": 0.00029096671932239183
+  },
+  "gaussian.LineE": {
+   "value": 6.368307670092859,
+   "frozen": false,
+   "sigma": 0.015985406031053195,
+   "err90": [
+    6.336581322193639,
+    6.399821377574459
+   ],
+   "err_flags": "FFFFFFFFF"
+  },
+  "gaussian.Sigma": {
+   "value": 0.01,
+   "frozen": true,
+   "sigma": 0.0
+  },
+  "gaussian.norm": {
+   "value": 3.9901306039777965e-06,
+   "frozen": false,
+   "sigma": 6.972262365770304e-07
+  },
+  "gaussian_6.LineE": {
+   "value": 6.746842207837509,
+   "frozen": false,
+   "sigma": 0.02698929467163043,
+   "err90": [
+    6.6975378418577645,
+    6.799225384028815
+   ],
+   "err_flags": "FFFFFFFFF"
+  },
+  "gaussian_6.Sigma": {
+   "value": 0.01,
+   "frozen": true,
+   "sigma": 0.0
+  },
+  "gaussian_6.norm": {
+   "value": 2.292973282568706e-06,
+   "frozen": false,
+   "sigma": 6.445462837501487e-07
+  },
+  "gaussian_7.LineE": {
+   "value": 7.025473514399487,
+   "frozen": false,
+   "sigma": 0.040591957371573326,
+   "err90": [
+    6.948272811356143,
+    7.0866588554647985
+   ],
+   "err_flags": "FFFFFFFFF"
+  },
+  "gaussian_7.Sigma": {
+   "value": 0.01,
+   "frozen": true,
+   "sigma": 0.0
+  },
+  "gaussian_7.norm": {
+   "value": 1.4891257587986592e-06,
+   "frozen": false,
+   "sigma": 6.047714378152676e-07
+  }
+ },
+ "pearson_chi2": 6517.7064814012865,
+ "state": [
+  [
+   [
+    1.0,
+    true,
+    ""
+   ],
+   [
+    5.085510821821863,
+    false,
+    ""
+   ],
+   [
+    17.210900081871177,
+    false,
+    ""
+   ],
+   [
+    0.7161400443527731,
+    false,
+    ""
+   ],
+   [
+    1.9276324880138944,
+    false,
+    ""
+   ],
+   [
+    0.0006700091777054263,
+    false,
+    ""
+   ],
+   [
+    6.368236128157824,
+    false,
+    ""
+   ],
+   [
+    0.01,
+    true,
+    ""
+   ],
+   [
+    3.990047103482302e-06,
+    false,
+    ""
+   ],
+   [
+    6.746841857669074,
+    false,
+    ""
+   ],
+   [
+    0.01,
+    true,
+    ""
+   ],
+   [
+    2.293161042739265e-06,
+    false,
+    ""
+   ],
+   [
+    7.0255922557174335,
+    false,
+    ""
+   ],
+   [
+    0.01,
+    true,
+    ""
+   ],
+   [
+    1.4890621980724473e-06,
+    false,
+    ""
+   ]
+  ]
+ ],
+ "deltaC_vs_fixed": 6.3848082611687005
+}

@@ -1,0 +1,345 @@
+{
+ "fits": {
+  "I2d": {
+   "name": "I2d",
+   "gauss_names": [
+    "gaussian"
+   ],
+   "expr": "constant*tbabs*pcfabs*pcfabs*(apec+gaussian)",
+   "cstat": 1496.5637377583787,
+   "dof": 1488,
+   "nfree": 9,
+   "aic": 1514.5637377583787,
+   "params": {
+    "constant.factor": {
+     "value": 1.0,
+     "frozen": true,
+     "sigma": 0.0
+    },
+    "TBabs.nH": {
+     "value": 4.64436987328556,
+     "frozen": false,
+     "sigma": 0.9285590917742504
+    },
+    "pcfabs.nH": {
+     "value": 16.410406957008814,
+     "frozen": false,
+     "sigma": 5.108007310848158
+    },
+    "pcfabs.CvrFract": {
+     "value": 0.7289817593601574,
+     "frozen": false,
+     "sigma": 0.08092092172401155
+    },
+    "pcfabs_4.nH": {
+     "value": 206.7092949924666,
+     "frozen": false,
+     "sigma": 85.16587050614123
+    },
+    "pcfabs_4.CvrFract": {
+     "value": 0.8046417317790887,
+     "frozen": false,
+     "sigma": 0.13949869649540592
+    },
+    "apec.kT": {
+     "value": 5.760665909487625,
+     "frozen": false,
+     "sigma": 1.352304780369796,
+     "err90": [
+      4.275701260852819,
+      11.341949840265837
+     ],
+     "err_flags": "FFFFFFFFF"
+    },
+    "apec.Abundanc": {
+     "value": 0.05421250185888836,
+     "frozen": false,
+     "sigma": 0.06928470706542578
+    },
+    "apec.Redshift": {
+     "value": 0.0,
+     "frozen": true,
+     "sigma": 0.0
+    },
+    "apec.norm": {
+     "value": 0.009772580391203302,
+     "frozen": false,
+     "sigma": 0.00852836834251798
+    },
+    "gaussian.LineE": {
+     "value": 6.4,
+     "frozen": true,
+     "sigma": 0.0
+    },
+    "gaussian.Sigma": {
+     "value": 0.01,
+     "frozen": true,
+     "sigma": 0.0
+    },
+    "gaussian.norm": {
+     "value": 1.0907321759660449e-05,
+     "frozen": false,
+     "sigma": 8.102019004478419e-06
+    }
+   },
+   "pearson_chi2": 6401.812501401534,
+   "state": [
+    [
+     [
+      1.0,
+      true,
+      ""
+     ],
+     [
+      4.6444616693306005,
+      false,
+      ""
+     ],
+     [
+      16.411476434752156,
+      false,
+      ""
+     ],
+     [
+      0.7290015854011486,
+      false,
+      ""
+     ],
+     [
+      206.7309230717922,
+      false,
+      ""
+     ],
+     [
+      0.804718515209785,
+      false,
+      ""
+     ],
+     [
+      5.759740538872334,
+      false,
+      ""
+     ],
+     [
+      0.05417177125428112,
+      false,
+      ""
+     ],
+     [
+      0.0,
+      true,
+      ""
+     ],
+     [
+      0.009777722473630122,
+      false,
+      ""
+     ],
+     [
+      6.4,
+      true,
+      ""
+     ],
+     [
+      0.01,
+      true,
+      ""
+     ],
+     [
+      1.0910064745362485e-05,
+      false,
+      ""
+     ]
+    ]
+   ]
+  },
+  "I2r": {
+   "name": "I2r",
+   "gauss_names": [
+    "gaussian"
+   ],
+   "expr": "constant*tbabs*pcfabs*(reflect*apec+gaussian)",
+   "cstat": 1497.8772057001659,
+   "dof": 1489,
+   "nfree": 8,
+   "aic": 1513.8772057001659,
+   "params": {
+    "constant.factor": {
+     "value": 1.0,
+     "frozen": true,
+     "sigma": 0.0
+    },
+    "TBabs.nH": {
+     "value": 4.279499886459491,
+     "frozen": false,
+     "sigma": 1.2763754094675501
+    },
+    "pcfabs.nH": {
+     "value": 11.223517779038598,
+     "frozen": false,
+     "sigma": 7.359124105039465
+    },
+    "pcfabs.CvrFract": {
+     "value": 0.6241019076347779,
+     "frozen": false,
+     "sigma": 0.17264099753688694
+    },
+    "reflect.rel_refl": {
+     "value": 2.568206118594613,
+     "frozen": false,
+     "sigma": 3.074668772921045,
+     "err90": [
+      -0.288880238323622,
+      7.570648978524936
+     ],
+     "err_flags": "FTFFFFFFF"
+    },
+    "reflect.Redshift": {
+     "value": 0.0,
+     "frozen": true,
+     "sigma": 0.0
+    },
+    "reflect.abund": {
+     "value": 1.0,
+     "frozen": true,
+     "sigma": 0.0
+    },
+    "reflect.Fe_abund": {
+     "value": 1.0,
+     "frozen": true,
+     "sigma": 0.0
+    },
+    "reflect.cosIncl": {
+     "value": 0.45,
+     "frozen": true,
+     "sigma": 0.0
+    },
+    "apec.kT": {
+     "value": 10.233358829100142,
+     "frozen": false,
+     "sigma": 2.0629497016904614,
+     "err90": [
+      5.578341398297839,
+      12.166334244800307
+     ],
+     "err_flags": "FFFFFFFFF"
+    },
+    "apec.Abundanc": {
+     "value": 0.3277589364329055,
+     "frozen": false,
+     "sigma": 0.21286818529393298
+    },
+    "apec.Redshift": {
+     "value": 0.0,
+     "frozen": true,
+     "sigma": 0.0
+    },
+    "apec.norm": {
+     "value": 0.0010918093902796962,
+     "frozen": false,
+     "sigma": 0.0003054067635066369
+    },
+    "gaussian.LineE": {
+     "value": 6.4,
+     "frozen": true,
+     "sigma": 0.0
+    },
+    "gaussian.Sigma": {
+     "value": 0.01,
+     "frozen": true,
+     "sigma": 0.0
+    },
+    "gaussian.norm": {
+     "value": 3.3254502831777104e-06,
+     "frozen": false,
+     "sigma": 1.4412327110259292e-06
+    }
+   },
+   "pearson_chi2": 6333.693435426738,
+   "state": [
+    [
+     [
+      1.0,
+      true,
+      ""
+     ],
+     [
+      4.280479886773491,
+      false,
+      ""
+     ],
+     [
+      11.240566464397732,
+      false,
+      ""
+     ],
+     [
+      0.6241677479692407,
+      false,
+      ""
+     ],
+     [
+      2.558751413287661,
+      false,
+      ""
+     ],
+     [
+      0.0,
+      true,
+      ""
+     ],
+     [
+      1.0,
+      true,
+      ""
+     ],
+     [
+      1.0,
+      true,
+      ""
+     ],
+     [
+      0.45,
+      true,
+      ""
+     ],
+     [
+      10.235298663214055,
+      false,
+      ""
+     ],
+     [
+      0.32815261507468113,
+      false,
+      ""
+     ],
+     [
+      0.0,
+      true,
+      ""
+     ],
+     [
+      0.0010927534958965262,
+      false,
+      ""
+     ],
+     [
+      6.4,
+      true,
+      ""
+     ],
+     [
+      0.01,
+      true,
+      ""
+     ],
+     [
+      3.324871995703737e-06,
+      false,
+      ""
+     ]
+    ]
+   ]
+  }
+ }
+}

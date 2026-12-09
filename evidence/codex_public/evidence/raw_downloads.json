@@ -1,0 +1,184 @@
+[
+  {
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xrism/data/obs/3/300013010/auxil/xa300013010.orb.gz",
+    "file": "xa300013010.orb.gz",
+    "bytes": 2529875,
+    "sha256": "bcee79d0338b8a28873087ae1e29a7220da10aa21e5ea474e24dfca6692e083d",
+    "last_modified": null
+  },
+  {
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xrism/data/obs/3/300013010/xtend/event_cl/xa300013010xtd_p0300000a0_cl.evt.gz",
+    "file": "xa300013010xtd_p0300000a0_cl.evt.gz",
+    "bytes": 516693647,
+    "sha256": "203d834e0ac8ec54cddd9c82055aad8b8605a50a73ff4d33fcc8cc6b1d509d88",
+    "last_modified": null
+  },
+  {
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xrism/data/obs/3/300013020/auxil/xa300013020.orb.gz",
+    "file": "xa300013020.orb.gz",
+    "bytes": 1989070,
+    "sha256": "9835d5d0e3192f6554a705fbcc71516b1115e0f98d2f13e5559f216650115878",
+    "last_modified": null
+  },
+  {
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xrism/data/obs/3/300013020/xtend/event_cl/xa300013020xtd_p0300000a0_cl.evt.gz",
+    "file": "xa300013020xtd_p0300000a0_cl.evt.gz",
+    "bytes": 611900408,
+    "sha256": "51357d39cb903fa4129de552d44b9483434d662f7e48ab3fa58d166fb5f2ea62",
+    "last_modified": null
+  },
+  {
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xrism/data/obs/3/300013030/auxil/xa300013030.orb.gz",
+    "file": "xa300013030.orb.gz",
+    "bytes": 1267651,
+    "sha256": "2bf430b93bd5ec19418b829e7b574e4e123868748ce14961b3e847ced5759f8e",
+    "last_modified": null
+  },
+  {
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xrism/data/obs/3/300013030/xtend/event_cl/xa300013030xtd_p0300000a0_cl.evt.gz",
+    "file": "xa300013030xtd_p0300000a0_cl.evt.gz",
+    "bytes": 285853476,
+    "sha256": "941d8b5e529d7316c1308bbffbc96327e8f108e78d7bfe766e580237e273ae11",
+    "last_modified": null
+  },
+  {
+    "url": "https://nasa-heasarc.s3.amazonaws.com/suzaku/data/obs/5/508001010/auxil/ae508001010.orb.gz",
+    "file": "ae508001010.orb.gz",
+    "bytes": 4307156,
+    "sha256": "a2edce89f04e606f1befb31bd75c119f0f0a729c4e6ad3c2252fc6096fd3b62a",
+    "last_modified": null
+  },
+  {
+    "url": "https://nasa-heasarc.s3.amazonaws.com/suzaku/data/obs/5/508001010/xis/event_cl/ae508001010xi0_0_3x3n066l_cl.evt.gz",
+    "file": "ae508001010xi0_0_3x3n066l_cl.evt.gz",
+    "bytes": 5495270,
+    "sha256": "36b0c40d9a5c5e4aa93cac6ac6db2a3eeb401b32ae9eb08b9f6c5eae1bc8d4f4",
+    "last_modified": null
+  },
+  {
+    "url": "https://nasa-heasarc.s3.amazonaws.com/suzaku/data/obs/5/508001010/xis/event_cl/ae508001010xi0_0_5x5n066l_cl.evt.gz",
+    "file": "ae508001010xi0_0_5x5n066l_cl.evt.gz",
+    "bytes": 2760731,
+    "sha256": "19f256e18fbbf9ae6df63eb9b51bd064a626e98d0bc7354398d5498ef6f74db9",
+    "last_modified": null
+  },
+  {
+    "url": "https://nasa-heasarc.s3.amazonaws.com/suzaku/data/obs/5/508001010/xis/event_cl/ae508001010xi3_0_3x3n066a_cl.evt.gz",
+    "file": "ae508001010xi3_0_3x3n066a_cl.evt.gz",
+    "bytes": 5915675,
+    "sha256": "61569bb0ea919aa606a1bb3caf4e8cff913d48a4717d60ee862e57d62b5d9c51",
+    "last_modified": null
+  },
+  {
+    "url": "https://nasa-heasarc.s3.amazonaws.com/suzaku/data/obs/5/508001010/xis/event_cl/ae508001010xi3_0_5x5n066a_cl.evt.gz",
+    "file": "ae508001010xi3_0_5x5n066a_cl.evt.gz",
+    "bytes": 2932683,
+    "sha256": "a6840a3895389f8ba41655dd43e406193cf4da5370ebe3effcdc35be2caa82d8",
+    "last_modified": null
+  },
+  {
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0830450101/ODF/3456_0830450101_SCX00000ROS.ASC.gz",
+    "file": "3456_0830450101_SCX00000ROS.ASC.gz",
+    "bytes": 18277,
+    "sha256": "1b2fa5b3989b4217ed13107ecd73fc35b80c4c2ba133cc7c3c2f64ddc20d1aa7",
+    "last_modified": null
+  },
+  {
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0830450101/ODF/3456_0830450101_SCX00000SUM.ASC",
+    "file": "3456_0830450101_SCX00000SUM.ASC",
+    "bytes": 28674,
+    "sha256": "5d3272de1e21c30ac6b79746fc4037759ad530a3a5d6ae8cdcbad6b3b62ccc44",
+    "last_modified": null
+  },
+  {
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0830450101/PPS/P0830450101M1U003MIEVLI0000.FTZ",
+    "file": "P0830450101M1U003MIEVLI0000.FTZ",
+    "bytes": 23492005,
+    "sha256": "f14c8b98e5a606092bcbd63cd601138ebaca23a8503eca6a50c2a05b607c0502",
+    "last_modified": null
+  },
+  {
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0830450101/PPS/P0830450101M2S002MIEVLI0000.FTZ",
+    "file": "P0830450101M2S002MIEVLI0000.FTZ",
+    "bytes": 31358175,
+    "sha256": "59e5f8cacce5839add7426dbaee668ccf5a93fb14fb0ef5de9ff522208398eee",
+    "last_modified": null
+  },
+  {
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0830450101/PPS/P0830450101PNS003PIEVLI0000.FTZ",
+    "file": "P0830450101PNS003PIEVLI0000.FTZ",
+    "bytes": 260832847,
+    "sha256": "235fdbcdc89a9c52331259a872b1f317e77134ae1f70c119308440363df700fb",
+    "last_modified": null
+  },
+  {
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0830450101/PPS/P0830450101EPX000OBSMLI0000.FTZ",
+    "file": "P0830450101EPX000OBSMLI0000.FTZ",
+    "bytes": 109254,
+    "sha256": "052af057469eb6325c324c73ff51336a7cfd2966dbfeb70bd53ca8c643644c80",
+    "last_modified": null
+  },
+  {
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0830450101/PPS/P0830450101M1U003BGSPEC0014.FTZ",
+    "file": "P0830450101M1U003BGSPEC0014.FTZ",
+    "bytes": 12310,
+    "sha256": "79a39b1824c3bb210d4e373a26045353420083b76ead69c25c4a6f3132144a63",
+    "last_modified": null
+  },
+  {
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0830450101/PPS/P0830450101M1U003SRCARF0014.FTZ",
+    "file": "P0830450101M1U003SRCARF0014.FTZ",
+    "bytes": 20025,
+    "sha256": "9c6a7e08fbe27eacb3ff653a7ca41d65889d72aa3ad095ee53fe180fa11d0ee4",
+    "last_modified": null
+  },
+  {
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0830450101/PPS/P0830450101M1U003SRSPEC0014.FTZ",
+    "file": "P0830450101M1U003SRSPEC0014.FTZ",
+    "bytes": 12929,
+    "sha256": "a37190dc3d2061413a4a66ec66e34a954a5e69444c8c6ff7c68a926c6c510458",
+    "last_modified": null
+  },
+  {
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0830450101/PPS/P0830450101M2S002BGSPEC0014.FTZ",
+    "file": "P0830450101M2S002BGSPEC0014.FTZ",
+    "bytes": 12506,
+    "sha256": "543cb4817f571a88292883389297d935c94180a88d7afd2270a4b067eeea6aa5",
+    "last_modified": null
+  },
+  {
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0830450101/PPS/P0830450101M2S002SRCARF0014.FTZ",
+    "file": "P0830450101M2S002SRCARF0014.FTZ",
+    "bytes": 19940,
+    "sha256": "af569eb62464deb3399b1d3806ed77a24a2dff6d5e426948c9615a45193cce32",
+    "last_modified": null
+  },
+  {
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0830450101/PPS/P0830450101M2S002SRSPEC0014.FTZ",
+    "file": "P0830450101M2S002SRSPEC0014.FTZ",
+    "bytes": 13310,
+    "sha256": "05688cd75067c6e982b1d54fc24772c1f99e9ed32670cacc1251210a31753818",
+    "last_modified": null
+  },
+  {
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0830450101/PPS/P0830450101PNS003BGSPEC0014.FTZ",
+    "file": "P0830450101PNS003BGSPEC0014.FTZ",
+    "bytes": 18181,
+    "sha256": "dddee3dbb11dec6509f0d88be31d92f33b1c4a5c70be29ec78663d40d3114bbb",
+    "last_modified": null
+  },
+  {
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0830450101/PPS/P0830450101PNS003SRCARF0014.FTZ",
+    "file": "P0830450101PNS003SRCARF0014.FTZ",
+    "bytes": 18278,
+    "sha256": "f55d91eeb74e9e637683f9cef8ec22d07825e2fc5a24ed00be64dbdab3e7a6eb",
+    "last_modified": null
+  },
+  {
+    "url": "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0830450101/PPS/P0830450101PNS003SRSPEC0014.FTZ",
+    "file": "P0830450101PNS003SRSPEC0014.FTZ",
+    "bytes": 18886,
+    "sha256": "11a2bda3ea8aa913a3092f51ac077f2817c8ed4bb565372c757cce928ef480d5",
+    "last_modified": null
+  }
+]

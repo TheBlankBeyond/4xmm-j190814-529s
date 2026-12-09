@@ -1,0 +1,1053 @@
+{
+ "note": "pre-2025 data only; XRISM 201061010 not accessed",
+ "P_orb_candidate_s": 13090.0,
+ "xmm2018_PN_quiet_fraction": 0.8019005847953217,
+ "xmm2018_M1_quiet_fraction": 0.9925925925925926,
+ "xmm2018_M2_quiet_fraction": 0.9675558759913482,
+ "xmm2018": {
+  "label": "XMM 2018 EPIC pn+MOS1+MOS2, 0.3-10 keV, flare-screened, 500-s bins",
+  "nbins": 269,
+  "span_s": 135000.0,
+  "exposure_s": 376991.82735586166,
+  "net_rate": 0.010597541847758435,
+  "chi2red_constant": 1.2355505268672828,
+  "best_period_s": 12949.640287769773,
+  "best_dchi2": 33.59460177295519,
+  "best_frac_amp": 0.14081995375911305,
+  "global_p_white": 0.0004997501249375312,
+  "sim_dchi2_p50_p99_max": [
+   9.449505912790293,
+   19.15510466162636,
+   26.55944366665742
+  ],
+  "ring_dchi2_at_best": 7.053534934570758,
+  "ring_best_period_s": 31952.662721893485,
+  "ring_best_dchi2": 20.405099564052453,
+  "at_13090s": {
+   "period_s": 13075.060532687641,
+   "dchi2": 33.128298750845005,
+   "frac_amp": 0.14008757822114845,
+   "frac_amp_err": 0.02431327645858714,
+   "p_single_chi2_2dof": 6.401493794553852e-08,
+   "ring_dchi2": 8.497730235065692
+  },
+  "frac_amp_3sigma_upper_limit_at_13090s": 0.21302740759690986,
+  "top_peaks": [
+   {
+    "period_s": 12949.640287769773,
+    "period_h": 3.59712230215827,
+    "dchi2": 33.59460177295519
+   },
+   {
+    "period_s": 10953.346855983764,
+    "period_h": 3.042596348884379,
+    "dchi2": 15.947223617541274
+   },
+   {
+    "period_s": 37241.379310344826,
+    "period_h": 10.344827586206897,
+    "dchi2": 10.406701896239946
+   },
+   {
+    "period_s": 9294.320137693623,
+    "period_h": 2.581755593803784,
+    "dchi2": 9.065872586776088
+   },
+   {
+    "period_s": 17034.7003154574,
+    "period_h": 4.731861198738167,
+    "dchi2": 6.844156670253835
+   }
+  ],
+  "injection_detection_fraction_vs_frac_amp": {
+   "13090s": {
+    "0.03": 0.005,
+    "0.05": 0.01,
+    "0.075": 0.17,
+    "0.1": 0.575,
+    "0.15": 0.9825,
+    "0.2": 1.0
+   },
+   "7200s": {
+    "0.03": 0.005,
+    "0.05": 0.0325,
+    "0.075": 0.1475,
+    "0.1": 0.475,
+    "0.15": 0.9725,
+    "0.2": 1.0
+   },
+   "21600s": {
+    "0.03": 0.0025,
+    "0.05": 0.03,
+    "0.075": 0.13,
+    "0.1": 0.4975,
+    "0.15": 0.9675,
+    "0.2": 1.0
+   },
+   "36000s": {
+    "0.03": 0.005,
+    "0.05": 0.0325,
+    "0.075": 0.155,
+    "0.1": 0.4425,
+    "0.15": 0.975,
+    "0.2": 1.0
+   }
+  },
+  "caveat": "white-noise null; chi2red_constant >1 indicates aperiodic variability (red noise) that makes white-noise p-values optimistic"
+ },
+ "xrism_300013010_gti": {
+  "n_merged": 70,
+  "exposure": 197044.20583376288,
+  "span": 368300.90625
+ },
+ "xrism_300013020_gti": {
+  "n_merged": 65,
+  "exposure": 177558.2627197504,
+  "span": 347625.9631359875
+ },
+ "xrism_300013030_gti": {
+  "n_merged": 38,
+  "exposure": 95282.6313598752,
+  "span": 204080.0
+ },
+ "xrism_spacecraft_orbit_s_from_window": 5751.82408544994,
+ "xrism": {
+  "per_exposure": [
+   {
+    "label": "XRISM Xtend 300013010, 0.5-10 keV, r<60\", 256-s bins",
+    "nbins": 796,
+    "span_s": 368128.0,
+    "exposure_s": 195279.84767580032,
+    "net_rate": 0.008105004273803205,
+    "chi2red_constant": 1.0535258746528888,
+    "best_period_s": 6483.855265292863,
+    "best_dchi2": 10.1085608414459,
+    "best_frac_amp": 0.1490185841470107,
+    "global_p_white": 0.7125748502994012,
+    "sim_dchi2_p50_p99_max": [
+     11.245088707740408,
+     20.927729802759803,
+     23.21926272278671
+    ],
+    "ring_dchi2_at_best": 5.527243816108063,
+    "ring_best_period_s": 5621.834552616757,
+    "ring_best_dchi2": 13.652510214589725,
+    "at_13090s": {
+     "period_s": 13067.36429038585,
+     "dchi2": 0.23867741007073218,
+     "frac_amp": 0.023100519072496373,
+     "frac_amp_err": 0.046761651525512066,
+     "p_single_chi2_2dof": 0.8875071467087898,
+     "ring_dchi2": 2.766600992668897,
+     "phase_rad_at_local_t0": null
+    },
+    "top_peaks": [
+     {
+      "period_s": 6483.855265292863,
+      "period_h": 1.8010709070257953,
+      "dchi2": 10.1085608414459
+     },
+     {
+      "period_s": 10440.23514043107,
+      "period_h": 2.9000653167864083,
+      "dchi2": 9.993150264926193
+     },
+     {
+      "period_s": 4368.884272672597,
+      "period_h": 1.213578964631277,
+      "dchi2": 8.80352213832963
+     },
+     {
+      "period_s": 3702.2281928938623,
+      "period_h": 1.028396720248295,
+      "dchi2": 8.3707948314391
+     },
+     {
+      "period_s": 4529.328421649182,
+      "period_h": 1.2581467837914395,
+      "dchi2": 6.412860551536159
+     }
+    ],
+    "ring_top_peaks": [
+     {
+      "period_s": 5621.834552616757,
+      "period_h": 1.5616207090602103,
+      "dchi2": 13.652510214589725
+     },
+     {
+      "period_s": 3792.3507639745562,
+      "period_h": 1.05343076777071,
+      "dchi2": 10.203437502748525
+     },
+     {
+      "period_s": 27530.141233207003,
+      "period_h": 7.647261453668612,
+      "dchi2": 9.099849011297998
+     }
+    ],
+    "window_top_peaks": [
+     {
+      "period_s": 5752.951338900073,
+      "period_h": 1.5980420385833536,
+      "dchi2": 3.387050875386687
+     },
+     {
+      "period_s": 11232.607167955004,
+      "period_h": 3.1201686577652787,
+      "dchi2": 0.3641827927650536
+     },
+     {
+      "period_s": 3876.7887460586853,
+      "period_h": 1.0768857627940793,
+      "dchi2": 0.19961461189755542
+     },
+     {
+      "period_s": 11958.701182103823,
+      "period_h": 3.321861439473284,
+      "dchi2": 0.13655583584883396
+     },
+     {
+      "period_s": 5621.834552616757,
+      "period_h": 1.5616207090602103,
+      "dchi2": 0.13271938172061037
+     }
+    ]
+   },
+   {
+    "label": "XRISM Xtend 300013020, 0.5-10 keV, r<60\", 256-s bins",
+    "nbins": 715,
+    "span_s": 347392.0,
+    "exposure_s": 175918.77881592512,
+    "net_rate": 0.008319793997271124,
+    "chi2red_constant": 1.0299661308247432,
+    "best_period_s": 4832.506953682418,
+    "best_dchi2": 12.079988217254204,
+    "best_frac_amp": 0.1654867185291501,
+    "global_p_white": 0.37325349301397204,
+    "sim_dchi2_p50_p99_max": [
+     11.208418690015773,
+     20.119089809685853,
+     24.057857242706383
+    ],
+    "ring_dchi2_at_best": 1.4136541576809456,
+    "ring_best_period_s": 5741.791795387587,
+    "ring_best_dchi2": 13.247048533483166,
+    "at_13090s": {
+     "period_s": 13067.36429038585,
+     "dchi2": 1.2107143889966936,
+     "frac_amp": 0.05212690938200477,
+     "frac_amp_err": 0.04765138358261041,
+     "p_single_chi2_2dof": 0.5458794066909257,
+     "ring_dchi2": 1.493558596854736,
+     "phase_rad_at_local_t0": null
+    },
+    "top_peaks": [
+     {
+      "period_s": 4832.506953682418,
+      "period_h": 1.3423630426895605,
+      "dchi2": 12.079988217254204
+     },
+     {
+      "period_s": 30667.689946277802,
+      "period_h": 8.518802762854945,
+      "dchi2": 10.864974890943397
+     },
+     {
+      "period_s": 7072.566371681401,
+      "period_h": 1.9646017699115002,
+      "dchi2": 10.808538566460799
+     },
+     {
+      "period_s": 8098.084912351792,
+      "period_h": 2.249468031208831,
+      "dchi2": 10.211898906604674
+     },
+     {
+      "period_s": 19796.878870448327,
+      "period_h": 5.49913301956898,
+      "dchi2": 9.174940520496595
+     }
+    ],
+    "ring_top_peaks": [
+     {
+      "period_s": 5741.791795387587,
+      "period_h": 1.5949421653854408,
+      "dchi2": 13.247048533483166
+     },
+     {
+      "period_s": 4136.860085925763,
+      "period_h": 1.1491278016460453,
+      "dchi2": 10.642820074719799
+     },
+     {
+      "period_s": 6172.8585772765755,
+      "period_h": 1.714682938132382,
+      "dchi2": 9.522303342261614
+     }
+    ],
+    "window_top_peaks": [
+     {
+      "period_s": 5752.951338900073,
+      "period_h": 1.5980420385833536,
+      "dchi2": 3.0379410485561436
+     },
+     {
+      "period_s": 11064.654575661061,
+      "period_h": 3.0735151599058503,
+      "dchi2": 0.43809097567627053
+     },
+     {
+      "period_s": 3886.9704780895777,
+      "period_h": 1.0797140216915493,
+      "dchi2": 0.29286507616750457
+     },
+     {
+      "period_s": 12007.211538461517,
+      "period_h": 3.3353365384615326,
+      "dchi2": 0.25608517668089
+     },
+     {
+      "period_s": 6211.720814549963,
+      "period_h": 1.7254780040416562,
+      "dchi2": 0.11912831441659255
+     }
+    ]
+   },
+   {
+    "label": "XRISM Xtend 300013030, 0.5-10 keV, r<60\", 256-s bins",
+    "nbins": 388,
+    "span_s": 203776.0,
+    "exposure_s": 94579.8156799376,
+    "net_rate": 0.008632962478623208,
+    "chi2red_constant": 0.9734272875765423,
+    "best_period_s": 10403.540744597742,
+    "best_dchi2": 10.339137839417115,
+    "best_frac_amp": 0.2040246865925001,
+    "global_p_white": 0.44510978043912175,
+    "sim_dchi2_p50_p99_max": [
+     9.928293677188542,
+     18.912278371602614,
+     22.23402671619666
+    ],
+    "ring_dchi2_at_best": 0.8130419095102209,
+    "ring_best_period_s": 3970.3909781906605,
+    "ring_best_dchi2": 10.111503525885617,
+    "at_13090s": {
+     "period_s": 13067.36429038585,
+     "dchi2": 2.8442665136980487,
+     "frac_amp": 0.10701575901752994,
+     "frac_amp_err": 0.06403144187194527,
+     "p_single_chi2_2dof": 0.24119892841833623,
+     "ring_dchi2": 1.2264858986114837,
+     "phase_rad_at_local_t0": null
+    },
+    "top_peaks": [
+     {
+      "period_s": 10403.540744597742,
+      "period_h": 2.889872429054928,
+      "dchi2": 10.339137839417115
+     },
+     {
+      "period_s": 8325.867277841424,
+      "period_h": 2.3127409105115064,
+      "dchi2": 9.672581262426085
+     },
+     {
+      "period_s": 6541.168767392358,
+      "period_h": 1.816991324275655,
+      "dchi2": 7.415135941274956
+     },
+     {
+      "period_s": 11494.318998993218,
+      "period_h": 3.192866388609227,
+      "dchi2": 5.669133691192432
+     },
+     {
+      "period_s": 18101.92525481311,
+      "period_h": 5.02831257078142,
+      "dchi2": 5.301799527314595
+     }
+    ],
+    "ring_top_peaks": [
+     {
+      "period_s": 3970.3909781906605,
+      "period_h": 1.102886382830739,
+      "dchi2": 10.111503525885617
+     },
+     {
+      "period_s": 4414.494034467511,
+      "period_h": 1.2262483429076418,
+      "dchi2": 9.25581763212636
+     },
+     {
+      "period_s": 5719.602089744494,
+      "period_h": 1.5887783582623596,
+      "dchi2": 8.089826094542074
+     }
+    ],
+    "window_top_peaks": [
+     {
+      "period_s": 5752.951338900073,
+      "period_h": 1.5980420385833536,
+      "dchi2": 1.5218677244830683
+     },
+     {
+      "period_s": 10982.547753194976,
+      "period_h": 3.0507077092208266,
+      "dchi2": 0.3543962872228849
+     },
+     {
+      "period_s": 3892.08142592772,
+      "period_h": 1.0811337294243666,
+      "dchi2": 0.20202002108700215
+     },
+     {
+      "period_s": 11958.701182103823,
+      "period_h": 3.321861439473284,
+      "dchi2": 0.12638543727022114
+     },
+     {
+      "period_s": 5466.110389166255,
+      "period_h": 1.5183639969906264,
+      "dchi2": 0.09606865846947525
+     }
+    ]
+   }
+  ],
+  "incoherent_sum_top_peaks": [
+   {
+    "period_s": 10440.23514043107,
+    "period_h": 2.9000653167864083,
+    "dchi2": 21.245170903141414
+   },
+   {
+    "period_s": 4832.506953682418,
+    "period_h": 1.3423630426895605,
+    "dchi2": 17.12658934314254
+   },
+   {
+    "period_s": 6483.855265292863,
+    "period_h": 1.8010709070257953,
+    "dchi2": 16.546809008731188
+   },
+   {
+    "period_s": 7072.566371681401,
+    "period_h": 1.9646017699115002,
+    "dchi2": 15.844441615078624
+   },
+   {
+    "period_s": 8349.352277475955,
+    "period_h": 2.3192645215210987,
+    "dchi2": 15.303139169210223
+   }
+  ],
+  "incoherent_sum_at_13090s": 4.293658312765475,
+  "incoherent_ring_sum_at_13090s": 5.486645488135117,
+  "incoherent_sum_null": "sum of 3 chi2(2) -> chi2(6) per frequency under white noise",
+  "coherent": {
+   "span_s": 1123533.90625,
+   "best_period_s": 10402.347252494426,
+   "best_dchi2": 15.51686404344008,
+   "best_frac_amp": 0.11703381148895364,
+   "global_p_white": 0.28903654485049834,
+   "sim_dchi2_p50_p99_max": [
+    14.0660533281621,
+    24.910637102907362,
+    28.809429532530352
+   ],
+   "top_peaks": [
+    {
+     "period_s": 10402.347252494426,
+     "period_h": 2.889540903470674,
+     "dchi2": 15.51686404344008
+    },
+    {
+     "period_s": 4819.28860683288,
+     "period_h": 1.3386912796758,
+     "dchi2": 12.120376771702475
+    },
+    {
+     "period_s": 11391.086043086934,
+     "period_h": 3.1641905675241486,
+     "dchi2": 11.523080437110584
+    },
+    {
+     "period_s": 25102.567166321263,
+     "period_h": 6.972935323978128,
+     "dchi2": 10.81657201535774
+    },
+    {
+     "period_s": 7027.237470171831,
+     "period_h": 1.952010408381064,
+     "dchi2": 10.667960696045071
+    },
+    {
+     "period_s": 4302.539590548389,
+     "period_h": 1.1951498862634415,
+     "dchi2": 10.281190229084125
+    },
+    {
+     "period_s": 18378.59881125157,
+     "period_h": 5.105166336458769,
+     "dchi2": 9.90054863260695
+    },
+    {
+     "period_s": 6527.136999134145,
+     "period_h": 1.813093610870596,
+     "dchi2": 9.508353262182691
+    }
+   ],
+   "ring_top_peaks": [
+    {
+     "period_s": 3792.4205686099262,
+     "period_h": 1.0534501579472018,
+     "dchi2": 15.261138148555592
+    },
+    {
+     "period_s": 3992.9028657862177,
+     "period_h": 1.109139684940616,
+     "dchi2": 13.231787477768712
+    },
+    {
+     "period_s": 5659.90004594652,
+     "period_h": 1.5721944572073665,
+     "dchi2": 13.008690391842006
+    },
+    {
+     "period_s": 5735.747659836946,
+     "period_h": 1.593263238843596,
+     "dchi2": 12.57690487895469
+    },
+    {
+     "period_s": 4647.354644877095,
+     "period_h": 1.290931845799193,
+     "dchi2": 11.168054638751416
+    }
+   ],
+   "window_top_peaks": [
+    {
+     "period_s": 5754.10720083971,
+     "period_h": 1.5983631113443637,
+     "dchi2": 7.888328487508397
+    },
+    {
+     "period_s": 11262.625101895324,
+     "period_h": 3.1285069727487014,
+     "dchi2": 0.41961852551462214
+    },
+    {
+     "period_s": 10987.276109263088,
+     "period_h": 3.052021141461969,
+     "dchi2": 0.3466002885013575
+    },
+    {
+     "period_s": 3897.671396129317,
+     "period_h": 1.0826864989248104,
+     "dchi2": 0.3279527908867195
+    },
+    {
+     "period_s": 3864.158345544549,
+     "period_h": 1.0733773182068191,
+     "dchi2": 0.30807127374684395
+    },
+    {
+     "period_s": 12080.005764778814,
+     "period_h": 3.355557156883004,
+     "dchi2": 0.30174197294992244
+    },
+    {
+     "period_s": 5828.735948820363,
+     "period_h": 1.6190933191167676,
+     "dchi2": 0.2860340719338875
+    },
+    {
+     "period_s": 11123.246843683275,
+     "period_h": 3.089790789912021,
+     "dchi2": 0.2790219373535605
+    }
+   ],
+   "at_13090s": {
+    "period_s": 13082.186782594714,
+    "dchi2": 0.8719816998344773,
+    "frac_amp": 0.027513496051855324,
+    "frac_amp_err": 0.02958783995078614,
+    "p_single_chi2_2dof": 0.6466236425682157
+   },
+   "max_within_pm50s_of_13090": {
+    "period_s": 13044.215772947191,
+    "dchi2": 1.7132372977206394,
+    "ring_dchi2_max": 2.979362169774163,
+    "n_freq": 6
+   },
+   "frac_amp_3sigma_upper_limit_at_13090s": 0.11627701590421374
+  },
+  "alias_periods_s": {
+   "f_orb/2 - f_day": 13270.542258636091,
+   "f_orb/2": 11503.64817089988,
+   "f_orb/2 + f_day": 10151.9730932884,
+   "6 f_day": 14400.0,
+   "7 f_day": 12342.857142857143,
+   "f_orb - 6 f_day": 9577.310596923531,
+   "f_orb-8f_day": 12305.375481035713,
+   "f_orb/3": 17255.47225634982,
+   "f_orb": 5751.82408544994
+  },
+  "proximity_of_13090s": {
+   "f_orb/2 - f_day": {
+    "period_s": 13270.542258636091,
+    "dfreq_Hz": 1.0393230412205517e-06,
+    "dfreq_in_units_of_1_over_T_single_195ks": 0.3850691867722144,
+    "dfreq_in_units_of_1_over_T_13d": 1.1677146763581563
+   },
+   "f_orb/2": {
+    "period_s": 11503.64817089988,
+    "dfreq_Hz": -1.053475103285352e-05,
+    "dfreq_in_units_of_1_over_T_single_195ks": -3.903125257672229,
+    "dfreq_in_units_of_1_over_T_13d": -11.836149979313138
+   },
+   "f_orb/2 + f_day": {
+    "period_s": 10151.9730932884,
+    "dfreq_Hz": -2.2108825106927592e-05,
+    "dfreq_in_units_of_1_over_T_single_195ks": -8.191319702116672,
+    "dfreq_in_units_of_1_over_T_13d": -24.84001463498443
+   },
+   "6 f_day": {
+    "period_s": 14400.0,
+    "dfreq_Hz": 6.949749596808416e-06,
+    "dfreq_in_units_of_1_over_T_single_195ks": 2.574882225617518,
+    "dfreq_in_units_of_1_over_T_13d": 7.808279311961522
+   },
+   "7 f_day": {
+    "period_s": 12342.857142857143,
+    "dfreq_Hz": -4.6243244772656555e-06,
+    "dfreq_in_units_of_1_over_T_single_195ks": -1.7133122188269252,
+    "dfreq_in_units_of_1_over_T_13d": -5.195585343709771
+   },
+   "f_orb - 6 f_day": {
+    "period_s": 9577.310596923531,
+    "dfreq_Hz": -2.8019251662515457e-05,
+    "dfreq_in_units_of_1_over_T_single_195ks": -10.381132740961975,
+    "dfreq_in_units_of_1_over_T_13d": -31.480579270587796
+   },
+   "f_orb-8f_day": {
+    "period_s": 12305.375481035713,
+    "dfreq_Hz": -4.871103514367313e-06,
+    "dfreq_in_units_of_1_over_T_single_195ks": -1.8047438520730894,
+    "dfreq_in_units_of_1_over_T_13d": -5.4728499592452104
+   },
+   "f_orb/3": {
+    "period_s": 17255.47225634982,
+    "dfreq_Hz": 1.8441563991848614e-05,
+    "dfreq_in_units_of_1_over_T_single_195ks": 6.832599458979911,
+    "dfreq_in_units_of_1_over_T_13d": 20.719722429121017
+   },
+   "f_orb": {
+    "period_s": 5751.82408544994,
+    "dfreq_Hz": -9.74636961069599e-05,
+    "dfreq_in_units_of_1_over_T_single_195ks": -36.11029940762864,
+    "dfreq_in_units_of_1_over_T_13d": -109.50376720461557
+   }
+  },
+  "note_T": "single-exposure spans are ~3.7e5 s (010), 3.4e5 s (020), 1.8e5 s (030); resolution 1/T ~ 2.7e-6 Hz -> period resolution at 13090 s ~ 460 s per exposure, ~15 s for the coherent 13-d span"
+ },
+ "SUMMARY_FOR_WS2": {
+  "written": "2026-11-30T13:02Z by WS1; pre-2025 data only (XMM 0830450101, XRISM 300013010/020/030); 201061010 NOT accessed",
+  "headline": "BLIND 1-12 h search of the uninterrupted XMM 2018 light curve (EPIC, 0.3-10 keV, 500-s bins, flare-screened, background-subtracted) has its highest peak at 12,987 (+113/-124) s = 3.607 +- 0.033 h (dchi2=1; 3-sigma range 12,580-13,360 s). 13,090 s (3.636 h) lies inside the 1-sigma interval. Fractional semi-amplitude 0.141 +- 0.024.",
+  "xmm2018": {
+   "best_period_s": 12986.582190303963,
+   "dchi2_1_interval_s": [
+    12862.845596569852,
+    13099.998326947803
+   ],
+   "dchi2_9_interval_s": [
+    12581.142746963109,
+    13359.267031785803
+   ],
+   "dchi2_peak": 33.59460177295518,
+   "global_p_white_noise_sim": "<=5e-4 (0 of 2000 simulations; analytic ~35 independent frequencies x exp(-16.8) ~ 2e-6)",
+   "global_p_red_noise_TK": {
+    "psd_fit_excluding_peak": 0.001999000499750125,
+    "psd_fit_including_peak": 0.02148925537231384,
+    "note": "fitted PSD slope alpha=0.18-0.31 (weak red noise); including the peak in the PSD fit is conservative"
+   },
+   "cycles_covered": 10.395344827586248,
+   "per_camera_frac_amp": {
+    "PN": [
+     0.16217909457874666,
+     0.035519735072439926,
+     1.678350991083311
+    ],
+    "M1": [
+     0.1610478617578156,
+     0.04849797693815667,
+     1.2463770871450153
+    ],
+    "M2": [
+     0.08931412265190379,
+     0.046086026722958966,
+     0.6818310975533499
+    ],
+    "MOS1+2": [
+     0.11922146740013505,
+     0.033422703588972785,
+     1.0237133500721576
+    ]
+   },
+   "energy_dependence_frac_amp": {
+    "0.3-2keV": [
+     0.30091805312875286,
+     0.07337645904705555
+    ],
+    "2-4.5keV": [
+     0.19206480434796316,
+     0.03452344446917176
+    ],
+    "4.5-10keV": [
+     0.030071565253000875,
+     0.038230744412892696
+    ],
+    "2-10keV": [
+     0.1152569842054925,
+     0.02564143791355152
+    ]
+   },
+   "halves": {
+    "first_half": [
+     0.09564639717046287,
+     0.0337799120710641,
+     1.2183354657874
+    ],
+    "second_half": [
+     0.18966376911413346,
+     0.035037541774445735,
+     1.3245191136020416
+    ]
+   },
+   "small_aperture_r10": [
+    0.1507697376714392,
+    0.034849240817687005
+   ],
+   "unscreened": [
+    0.12528720978530727,
+    0.02382773501049287
+   ],
+   "background_caveat": "the background ring is itself modulated near this period (ring dchi2 = 15 in pn, 15-20 in MOS at 12,950-13,090 s; ring amplitude 3-10%), and the pn >10 keV flare-rate periodogram peaks at 13,600 s. The source signal survives a 10-arcsec aperture, no flare screening, and is absent above 4.5 keV where soft-proton contamination would be strongest, so it is not background leakage, but the coincidence of timescales means the white-noise significance should not be quoted alone.",
+   "injection": "90% detection (global white p<0.01, right frequency) needs a fractional amplitude of ~0.13-0.15 for any period 2-10 h; 0.10 is detected ~50% of the time; 0.075 ~15%"
+  },
+  "xrism2024": {
+   "full_band_0p5_10keV": {
+    "coherent_13d_amp_at_13090s": [
+     0.027513496051855324,
+     0.02958783995078614
+    ],
+    "three_sigma_upper": 0.11627701590421374,
+    "per_exposure_amp_err": [
+     [
+      0.023100519072496373,
+      0.046761651525512066
+     ],
+     [
+      0.05212690938200477,
+      0.04765138358261041
+     ],
+     [
+      0.10701575901752994,
+      0.06403144187194527
+     ]
+    ],
+    "blind_1_12h_best": {
+     "period_s": 10402.347252494426,
+     "dchi2": 15.51686404344008,
+     "global_p_white": 0.28903654485049834
+    }
+   },
+   "soft_band_0p5_4p5keV_POST_HOC": {
+    "peak_in_11500_14500s": {
+     "period_s": 12867.44315030498,
+     "dchi2": 14.793948984754067,
+     "frac_amp": 0.17784471461329524,
+     "amp_err": 0.04643432428227787
+    },
+    "amp_at_13090s": [
+     0.052,
+     0.046
+    ],
+    "amp_at_12950s": [
+     0.1,
+     0.046
+    ],
+    "blind_1_12h_rank": "second-highest of ~285 independent frequencies (highest: 10,406 s, dchi2 19.7); single-trial p=6e-4, x20 trials in the 11.5-14.5 ks window = 0.012, not significant blind",
+    "phases_per_exposure_at_12867s_rad": [
+     1.73,
+     2.1,
+     2.03
+    ],
+    "ring_dchi2": 0.7,
+    "note": "band chosen AFTER seeing that the XMM modulation is confined below 4.5 keV: post hoc, supportive at most"
+   },
+   "hard_weighted_2_10keV": {
+    "coherent_max_dchi2_11500_14500s": 6.630197385805575,
+    "injected_14pct_p5_p50": [
+     13.619612206499053,
+     26.37381996997582
+    ],
+    "note": "a 14% energy-independent coherent modulation is excluded (0 of 300 injections as low as observed); an XMM-like energy-dependent one (19% at 2-4.5, ~3% above 4.5 keV -> ~10% in the XRISM 2-10 keV mix) is only mildly disfavoured"
+   },
+   "period_resolution": "coherent 13-d span: 1/T -> dP ~ 150 s at 13 ks (so 12,870 s and 13,090 s are 1.5 resolution elements apart); single exposure: dP ~ 450-900 s"
+  },
+  "aliases_for_xrism": {
+   "spacecraft_orbit_s": 5751.82408544994,
+   "note": "13,090 s is 0.2-0.4 single-exposure resolution elements (1.2 elements over 13 d) from f_orb/2 - f_day = 1/13,271 s; the window function has only weak power there (dchi2 of the exposure curve 0.3-0.4 vs 7.9 at the orbit), and the background ring shows nothing (dchi2<3). Day harmonics 6/d = 14,400 s and 7/d = 12,343 s are >=1.7 single-exposure elements away. For the spin sidebands: omega-2*Omega(13,090 s) = 575.7 s coincides with the 10th orbital harmonic of XRISM (575.2 s), so that sideband cannot be tested with XRISM.",
+   "table": {
+    "f_orb/2 - f_day": {
+     "period_s": 13270.542258636091,
+     "dfreq_Hz": 1.0393230412205517e-06,
+     "dfreq_in_units_of_1_over_T_single_195ks": 0.3850691867722144,
+     "dfreq_in_units_of_1_over_T_13d": 1.1677146763581563
+    },
+    "f_orb/2": {
+     "period_s": 11503.64817089988,
+     "dfreq_Hz": -1.053475103285352e-05,
+     "dfreq_in_units_of_1_over_T_single_195ks": -3.903125257672229,
+     "dfreq_in_units_of_1_over_T_13d": -11.836149979313138
+    },
+    "f_orb/2 + f_day": {
+     "period_s": 10151.9730932884,
+     "dfreq_Hz": -2.2108825106927592e-05,
+     "dfreq_in_units_of_1_over_T_single_195ks": -8.191319702116672,
+     "dfreq_in_units_of_1_over_T_13d": -24.84001463498443
+    },
+    "6 f_day": {
+     "period_s": 14400.0,
+     "dfreq_Hz": 6.949749596808416e-06,
+     "dfreq_in_units_of_1_over_T_single_195ks": 2.574882225617518,
+     "dfreq_in_units_of_1_over_T_13d": 7.808279311961522
+    },
+    "7 f_day": {
+     "period_s": 12342.857142857143,
+     "dfreq_Hz": -4.6243244772656555e-06,
+     "dfreq_in_units_of_1_over_T_single_195ks": -1.7133122188269252,
+     "dfreq_in_units_of_1_over_T_13d": -5.195585343709771
+    },
+    "f_orb - 6 f_day": {
+     "period_s": 9577.310596923531,
+     "dfreq_Hz": -2.8019251662515457e-05,
+     "dfreq_in_units_of_1_over_T_single_195ks": -10.381132740961975,
+     "dfreq_in_units_of_1_over_T_13d": -31.480579270587796
+    },
+    "f_orb-8f_day": {
+     "period_s": 12305.375481035713,
+     "dfreq_Hz": -4.871103514367313e-06,
+     "dfreq_in_units_of_1_over_T_single_195ks": -1.8047438520730894,
+     "dfreq_in_units_of_1_over_T_13d": -5.4728499592452104
+    },
+    "f_orb/3": {
+     "period_s": 17255.47225634982,
+     "dfreq_Hz": 1.8441563991848614e-05,
+     "dfreq_in_units_of_1_over_T_single_195ks": 6.832599458979911,
+     "dfreq_in_units_of_1_over_T_13d": 20.719722429121017
+    },
+    "f_orb": {
+     "period_s": 5751.82408544994,
+     "dfreq_Hz": -9.74636961069599e-05,
+     "dfreq_in_units_of_1_over_T_single_195ks": -36.11029940762864,
+     "dfreq_in_units_of_1_over_T_13d": -109.50376720461557
+    }
+   }
+  },
+  "sidebands": {
+   "xmm2018": {
+    "omega-1Omega_13090": {
+     "period_s": 551.6152297365829,
+     "power_max_within_half_res": 3.4873949444071193,
+     "amp_net": 0.0452442135523583,
+     "amp_3sigma_upper": 0.11792736198732547,
+     "p_single": 0.17487261713327376
+    },
+    "omega+1Omega_13090": {
+     "period_s": 508.738541086149,
+     "power_max_within_half_res": 3.9061399591727732,
+     "amp_net": 0.04788355398645069,
+     "amp_3sigma_upper": 0.12056670242141784,
+     "p_single": 0.1418379628560397
+    },
+    "omega-2Omega_13090": {
+     "period_s": 575.883057471379,
+     "power_max_within_half_res": 7.844493697794559,
+     "amp_net": 0.06785704385567919,
+     "amp_3sigma_upper": 0.14054019229064635,
+     "p_single": 0.019796564847231687
+    },
+    "omega+2Omega_13090": {
+     "period_s": 489.70626817315036,
+     "power_max_within_half_res": 3.3336260755682727,
+     "amp_net": 0.04423549780998258,
+     "amp_3sigma_upper": 0.11691864624494974,
+     "p_single": 0.1888479589276961
+    },
+    "omega-1Omega_12950": {
+     "period_s": 551.8666434795489,
+     "power_max_within_half_res": 3.4873949444071193,
+     "amp_net": 0.0452442135523583,
+     "amp_3sigma_upper": 0.11792736198732547,
+     "p_single": 0.17487261713327376
+    },
+    "omega+1Omega_12950": {
+     "period_s": 508.524879982729,
+     "power_max_within_half_res": 3.9061399591727732,
+     "amp_net": 0.04788355398645069,
+     "amp_3sigma_upper": 0.12056670242141784,
+     "p_single": 0.1418379628560397
+    },
+    "omega-2Omega_12950": {
+     "period_s": 576.4313729777367,
+     "power_max_within_half_res": 6.023191077300552,
+     "amp_net": 0.05946012216497485,
+     "amp_3sigma_upper": 0.13214327059994202,
+     "p_single": 0.04921309469049455
+    },
+    "omega+2Omega_12950": {
+     "period_s": 489.3104745506695,
+     "power_max_within_half_res": 2.017740614368891,
+     "amp_net": 0.0344147916538963,
+     "amp_3sigma_upper": 0.10709794008886346,
+     "p_single": 0.36463066763277313
+    },
+    "2omega-1Omega_13090": {
+     "period_s": 270.11623858851357,
+     "power_max_within_half_res": 13.401847266131577,
+     "amp_net": 0.08869411586492967,
+     "amp_3sigma_upper": 0.16137726429989685,
+     "p_single": 0.001229775516621753
+    },
+    "2omega+1Omega_13090": {
+     "period_s": 259.4102168869207,
+     "power_max_within_half_res": 4.516885583358372,
+     "amp_net": 0.051491082437423716,
+     "amp_3sigma_upper": 0.12417423087239088,
+     "p_single": 0.10451310678323225
+    },
+    "2omega-2Omega_13090": {
+     "period_s": 275.80761486829147,
+     "power_max_within_half_res": 1.245603369603761,
+     "amp_net": 0.027039730825028252,
+     "amp_3sigma_upper": 0.09972287925999541,
+     "p_single": 0.5364393961499576
+    },
+    "2omega+2Omega_13090": {
+     "period_s": 254.3692705430745,
+     "power_max_within_half_res": 3.6470211557947714,
+     "amp_net": 0.04626809494062484,
+     "amp_3sigma_upper": 0.118951243375592,
+     "p_single": 0.16145794416194162
+    },
+    "2omega-1Omega_12950": {
+     "period_s": 270.1765107689227,
+     "power_max_within_half_res": 12.613726214171997,
+     "amp_net": 0.08604669160860243,
+     "amp_3sigma_upper": 0.1587298400435696,
+     "p_single": 0.001823745168967933
+    },
+    "2omega+1Omega_12950": {
+     "period_s": 259.35465208891185,
+     "power_max_within_half_res": 4.536153149074787,
+     "amp_net": 0.05160078768062356,
+     "amp_3sigma_upper": 0.12428393611559072,
+     "p_single": 0.10351108458854294
+    },
+    "2omega-2Omega_12950": {
+     "period_s": 275.93332173977444,
+     "power_max_within_half_res": 2.539591889966974,
+     "amp_net": 0.038609523564172424,
+     "amp_3sigma_upper": 0.11129267199913959,
+     "p_single": 0.2808889327266935
+    },
+    "2omega+2Omega_12950": {
+     "period_s": 254.2624399913645,
+     "power_max_within_half_res": 7.170161615891625,
+     "amp_net": 0.06487493700886279,
+     "amp_3sigma_upper": 0.13755808544382997,
+     "p_single": 0.027734426377602314
+    }
+   },
+   "xmm2018_blind": {
+    "omega": {
+     "n_indep": 68.6,
+     "max_power": 17.399079187726453,
+     "global_p": 0.011368882331979524,
+     "top": [
+      {
+       "period_s": 517.8959512184282,
+       "power": 17.399079187726453,
+       "implied_Porb_s": 24016.675518507796,
+       "side": "upper (w+W)"
+      },
+      {
+       "period_s": 495.2748128830114,
+       "power": 9.512208787103582,
+       "implied_Porb_s": 7702.437783168631,
+       "side": "upper (w+W)"
+      },
+      {
+       "period_s": 520.4929963329594,
+       "power": 9.30874488586607,
+       "implied_Porb_s": 31246.68632257355,
+       "side": "upper (w+W)"
+      },
+      {
+       "period_s": 574.3273355672247,
+       "power": 8.414747175900116,
+       "implied_Porb_s": 6752.891928380029,
+       "side": "lower freq (w-W)"
+      },
+      {
+       "period_s": 537.0663955680445,
+       "power": 7.99548702665495,
+       "implied_Porb_s": 36650.350197364634,
+       "side": "lower freq (w-W)"
+      }
+     ]
+    },
+    "two_omega": {
+     "n_indep": 68.6,
+     "max_power": 13.401847266131577,
+     "global_p": 0.08094978438712519,
+     "top": [
+      {
+       "period_s": 269.8858056906685,
+       "power": 13.401847266131577,
+       "implied_Porb_s": 13654.995449837643,
+       "side": "lower freq (w-W)"
+      },
+      {
+       "period_s": 262.8924042451701,
+       "power": 10.843485241476262,
+       "implied_Porb_s": 39473.480549838656,
+       "side": "upper (w+W)"
+      },
+      {
+       "period_s": 274.66529865144577,
+       "power": 9.952662169343629,
+       "implied_Porb_s": 7261.675914544198,
+       "side": "lower freq (w-W)"
+      },
+      {
+       "period_s": 278.1186637768982,
+       "power": 9.726844914006785,
+       "implied_Porb_s": 5466.973639684292,
+       "side": "lower freq (w-W)"
+      },
+      {
+       "period_s": 253.98527373591304,
+       "power": 7.691063778909034,
+       "implied_Porb_s": 6299.924755035911,
+       "side": "upper (w+W)"
+      }
+     ]
+    }
+   },
+   "note": "no significant orbital sideband: strongest feature at a predicted position is 2omega-Omega (270.1 s) with Rayleigh power 13.4 (single-trial p=1.2e-3; ~16 sideband positions examined -> ~0.02); 3-sigma upper limits on sideband amplitudes are 10-16% of the net rate, i.e. not below the spin amplitudes themselves (17%)"
+  },
+  "verdict": "A ~3.6-h modulation IS present in the pre-2025 XMM 2018 data at 3.5-4.6 sigma (white noise) / 2.3-3.1 sigma (red-noise calibrated), soft (absorption-like), in pn and MOS independently, phase-stable across both halves (10 cycles). XRISM 2024 does not independently confirm it: nothing in the full band (3-sigma limit 12% at exactly 13,090 s), a marginal post-hoc soft-band peak at 12,870 s. If the 3.636-h candidate reported by Codex was derived from XMM 0830450101 itself, the XMM result here is a reproduction, not an independent confirmation; WS1 does not know which data Codex used."
+ }
+}
